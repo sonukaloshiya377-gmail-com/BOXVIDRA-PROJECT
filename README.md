@@ -54,6 +54,11 @@ It's not available right now
 
 #
 
+* `Primary Cores` 8 Cores
+* `HUD` Mangohud (Only for Wow64)
+* `Wine` 8.18 Staging for `(Only For Wow64)` and 8.25 for `(Box86-64)`
+* `Theme` Windows 10 Theme (red, gaming) or
+Windows 10 Theme (light) or
 ### Run Boxvidra Native :
 * `boxvidra-native` To Run Boxvidra Native
 * `boxvidra-native --update` To Update Boxvidra Native 
@@ -87,12 +92,7 @@ It's not available right now
 
 ### Recommend Settings For Boxvidra Native:
 * `DXVK` 2.2 gplasync or 2.3 gplasync
-* `Turnip`V4 or V3
-* `Primary Cores` 8 Cores
-* `HUD` Mangohud (Only for Wow64)
-* `Wine` 8.18 Staging for `(Only For Wow64)` and 8.25 for `(Box86-64)`
-* `Theme` Windows 10 Theme (red, gaming) or
-Windows 10 Theme (light) or Windows 11 Theme (light).
+* `Turnip`V4 or V3 Windows 11 Theme (light).
 
 ### Recommend Settings For Boxvidra Proot:
 * `DXVK` 2.2 gplasync or 2.3 gplasync
